@@ -1,20 +1,20 @@
 {
-  "name": "geomdl",
-  "package": "geomdl",
-  "version": "1.0.0",
-  "title": "مكتبة geomdl — مكتبة geomdl للغة APL للغة APL",
-  "description": "مكتبة geomdl للغة APL. كلمات عربية للغة APL تلف حزمة geomdl.",
-  "entry": "geomdl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "geomdl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "geomdl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-geomdl"
+ "name": "geomdl",
+ "package": "geomdl",
+ "version": "1.0.0",
+ "title": "مكتبة geomdl للغة APL",
+ "description": "مكتبة geomdl للغة APL. كلمات عربية للغة APL تلف حزمة geomdl.",
+ "entry": "geomdl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "geomdl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "geomdl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-geomdl"
 }
